@@ -1,0 +1,7 @@
+./*/.idea
+.idea
+classroom
+echo-client/files
+echo-server/files
+!echo-client/files/client.jpg
+!echo-server/files/server.jpg
